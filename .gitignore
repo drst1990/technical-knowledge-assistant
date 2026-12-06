@@ -1,0 +1,19 @@
+# API secrets
+.env
+
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Pytest
+.pytest_cache/
+
+# IDE
+.vscode/
+
+# Operating system
+.DS_Store
+Thumbs.db
